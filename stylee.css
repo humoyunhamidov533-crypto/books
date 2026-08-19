@@ -1,0 +1,45 @@
+.container {
+    display: flex;
+    gap: 25px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.header {
+    background-color: black;
+}
+
+.sidebar {
+    width: 220px;
+}
+
+.books__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 0;
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.book__item {
+    display: flex;
+}
+
+.book-card {
+    width: 210px !important; 
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+footer {
+    background-color: #212529;
+    color: #fff;
+    padding: 20px;
+    margin-top: auto;
+}
